@@ -7,6 +7,7 @@ import { AuditLog } from '../models/audit.model';
 import { PredictionRecord } from '../models/prediction.model';
 import { ModelMetadataRecord } from '../models/model-metadata.model';
 import { AlertRecord } from '../models/alert.model';
+import { DecisionScenario, SimulationHistory, AppliedTacticalDecision } from '../models/decision.model';
 
 dotenv.config();
 
@@ -78,7 +79,16 @@ export const AppDataSource = new DataSource({
   database: dbName,
   synchronize: !isProduction, // Set to false in production
   logging: isProduction ? ['error', 'warn'] : false,
-  entities: [CrimeIncident, AuditLog, PredictionRecord, ModelMetadataRecord, AlertRecord],
+  entities: [
+    CrimeIncident,
+    AuditLog,
+    PredictionRecord,
+    ModelMetadataRecord,
+    AlertRecord,
+    DecisionScenario,
+    SimulationHistory,
+    AppliedTacticalDecision
+  ],
   migrations: [path.join(__dirname, '../migrations/*.ts')],
   subscribers: [],
 });

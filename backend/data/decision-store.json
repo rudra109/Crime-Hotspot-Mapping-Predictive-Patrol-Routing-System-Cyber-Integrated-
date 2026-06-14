@@ -1,0 +1,911 @@
+{
+  "scenarios": [
+    {
+      "id": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "baseSecurityUnitsNeeded": 18,
+      "expectedCrowdDensity": "Extreme (>100,000)",
+      "targetResponseMins": 5,
+      "sectorMultipliers": {
+        "Maninagar": 2.5,
+        "CG Road": 2,
+        "Vastrapur": 1.2,
+        "Thaltej": 0.8
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "id": "POLITICAL_RALLY",
+      "name": "SG Highway Dignitary Security Rally",
+      "description": "High-profile political meeting with VIP protocols, temporary street blockades, and elevated digital security risk/cyber-espionage profiling.",
+      "hazardLevel": "HIGH",
+      "baseSecurityUnitsNeeded": 12,
+      "expectedCrowdDensity": "High (15,000 - 30,000)",
+      "targetResponseMins": 4,
+      "sectorMultipliers": {
+        "SG Highway": 2.2,
+        "Thaltej": 1.5,
+        "Satellite": 1.3,
+        "Chandkheda": 0.9
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "Dignitary Convoy Zone - SG Highway Corridor",
+          "severity": "critical"
+        }
+      ]
+    },
+    {
+      "id": "DIWALI_FESTIVAL",
+      "name": "Diwali Commercial Shopping & Fire Safety Week",
+      "description": "Peak commercial activity in Vastrapur, Satellite, and CG Road. Elevated risk of commercial theft, fire hazards from fireworks, and parking congestions.",
+      "hazardLevel": "MODERATE",
+      "baseSecurityUnitsNeeded": 8,
+      "expectedCrowdDensity": "Moderate-High (scattered)",
+      "targetResponseMins": 6,
+      "sectorMultipliers": {
+        "Vastrapur": 1.8,
+        "Satellite": 1.6,
+        "CG Road": 1.5,
+        "Maninagar": 1.2
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-df-001",
+          "type": "construction",
+          "lat": 23.0398,
+          "lng": 72.5281,
+          "radius": 500,
+          "description": "Vastrapur Shopping District Fire Hazard Vigilance",
+          "severity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "ELECTION_DAY",
+      "name": "City-wide General Polling Security Phase",
+      "description": "Securing polling booths in key Ahmedabad sectors. High demand for mobile incident response units to de-escalate polling disputes.",
+      "hazardLevel": "HIGH",
+      "baseSecurityUnitsNeeded": 14,
+      "expectedCrowdDensity": "Widespread Moderate (polling booths)",
+      "targetResponseMins": 4.5,
+      "sectorMultipliers": {
+        "Chandkheda": 1.6,
+        "Naranpura": 1.5,
+        "Bapunagar": 1.8,
+        "Memnagar": 1.2
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ed-001",
+          "type": "curfew",
+          "lat": 23.0522,
+          "lng": 72.5678,
+          "radius": 300,
+          "description": "Polling Booth Sec 144 - Naranpura Central School Area",
+          "severity": "high"
+        }
+      ]
+    }
+  ],
+  "simulations": [
+    {
+      "id": "sim-1781419683267",
+      "timestamp": "2026-06-14T06:48:03.267Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781419603951",
+      "timestamp": "2026-06-14T06:46:43.952Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781419314478",
+      "timestamp": "2026-06-14T06:41:54.478Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781419273383",
+      "timestamp": "2026-06-14T06:41:13.383Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781419015935",
+      "timestamp": "2026-06-14T06:36:55.935Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 5,
+        "CG Road": 4,
+        "Vastrapur": 2.4,
+        "Thaltej": 1.6
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid.",
+        "Crowd surge potential is EXTREMELY HIGH. Recommend locking down central transit corridors."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418991633",
+      "timestamp": "2026-06-14T06:36:31.633Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 5,
+        "CG Road": 4,
+        "Vastrapur": 2.4,
+        "Thaltej": 1.6
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid.",
+        "Crowd surge potential is EXTREMELY HIGH. Recommend locking down central transit corridors."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418966641",
+      "timestamp": "2026-06-14T06:36:06.642Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 5,
+        "CG Road": 4,
+        "Vastrapur": 2.4,
+        "Thaltej": 1.6
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid.",
+        "Crowd surge potential is EXTREMELY HIGH. Recommend locking down central transit corridors."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418935995",
+      "timestamp": "2026-06-14T06:35:35.995Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 5,
+        "CG Road": 4,
+        "Vastrapur": 2.4,
+        "Thaltej": 1.6
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid.",
+        "Crowd surge potential is EXTREMELY HIGH. Recommend locking down central transit corridors."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418868652",
+      "timestamp": "2026-06-14T06:34:28.652Z",
+      "scenarioId": "ELECTION_DAY",
+      "name": "City-wide General Polling Security Phase",
+      "description": "Securing polling booths in key Ahmedabad sectors. High demand for mobile incident response units to de-escalate polling disputes.",
+      "hazardLevel": "HIGH",
+      "targetUnits": 14,
+      "availableUnits": 6,
+      "resourceDeficit": 8,
+      "sectorMultipliers": {
+        "Chandkheda": 3.2,
+        "Naranpura": 3,
+        "Bapunagar": 3.6,
+        "Memnagar": 2.4
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ed-001",
+          "type": "curfew",
+          "lat": 23.0522,
+          "lng": 72.5678,
+          "radius": 300,
+          "description": "Polling Booth Sec 144 - Naranpura Central School Area",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 8 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 86,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418780490",
+      "timestamp": "2026-06-14T06:33:00.490Z",
+      "scenarioId": "DIWALI_FESTIVAL",
+      "name": "Diwali Commercial Shopping & Fire Safety Week",
+      "description": "Peak commercial activity in Vastrapur, Satellite, and CG Road. Elevated risk of commercial theft, fire hazards from fireworks, and parking congestions.",
+      "hazardLevel": "MODERATE",
+      "targetUnits": 8,
+      "availableUnits": 6,
+      "resourceDeficit": 2,
+      "sectorMultipliers": {
+        "Vastrapur": 3.6,
+        "Satellite": 3.2,
+        "CG Road": 3,
+        "Maninagar": 2.4
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-df-001",
+          "type": "construction",
+          "lat": 23.0398,
+          "lng": 72.5281,
+          "radius": 500,
+          "description": "Vastrapur Shopping District Fire Hazard Vigilance",
+          "severity": "medium"
+        }
+      ],
+      "advisories": [
+        "Deficit of 2 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 91,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418407367",
+      "timestamp": "2026-06-14T06:26:47.367Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "name": "SG Highway Dignitary Security Rally",
+      "description": "High-profile political meeting with VIP protocols, temporary street blockades, and elevated digital security risk/cyber-espionage profiling.",
+      "hazardLevel": "HIGH",
+      "targetUnits": 12,
+      "availableUnits": 6,
+      "resourceDeficit": 6,
+      "sectorMultipliers": {
+        "SG Highway": 4.4,
+        "Thaltej": 3,
+        "Satellite": 2.6,
+        "Chandkheda": 1.8
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "Dignitary Convoy Zone - SG Highway Corridor",
+          "severity": "critical"
+        }
+      ],
+      "advisories": [
+        "Deficit of 6 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 88,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418365627",
+      "timestamp": "2026-06-14T06:26:05.627Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "name": "SG Highway Dignitary Security Rally",
+      "description": "High-profile political meeting with VIP protocols, temporary street blockades, and elevated digital security risk/cyber-espionage profiling.",
+      "hazardLevel": "HIGH",
+      "targetUnits": 12,
+      "availableUnits": 6,
+      "resourceDeficit": 6,
+      "sectorMultipliers": {
+        "SG Highway": 2.64,
+        "Thaltej": 1.8,
+        "Satellite": 1.56,
+        "Chandkheda": 1.08
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "Dignitary Convoy Zone - SG Highway Corridor",
+          "severity": "critical"
+        }
+      ],
+      "advisories": [
+        "Deficit of 6 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 88,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781418328718",
+      "timestamp": "2026-06-14T06:25:28.718Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781417969797",
+      "timestamp": "2026-06-14T06:19:29.797Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "name": "SG Highway Dignitary Security Rally",
+      "description": "High-profile political meeting with VIP protocols, temporary street blockades, and elevated digital security risk/cyber-espionage profiling.",
+      "hazardLevel": "HIGH",
+      "targetUnits": 12,
+      "availableUnits": 6,
+      "resourceDeficit": 6,
+      "sectorMultipliers": {
+        "SG Highway": 4.4,
+        "Thaltej": 3,
+        "Satellite": 2.6,
+        "Chandkheda": 1.8
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "Dignitary Convoy Zone - SG Highway Corridor",
+          "severity": "critical"
+        }
+      ],
+      "advisories": [
+        "Deficit of 6 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 88,
+      "crowdMultiplier": 2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781417927682",
+      "timestamp": "2026-06-14T06:18:47.682Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "name": "SG Highway Dignitary Security Rally",
+      "description": "High-profile political meeting with VIP protocols, temporary street blockades, and elevated digital security risk/cyber-espionage profiling.",
+      "hazardLevel": "HIGH",
+      "targetUnits": 12,
+      "availableUnits": 6,
+      "resourceDeficit": 6,
+      "sectorMultipliers": {
+        "SG Highway": 2.64,
+        "Thaltej": 1.8,
+        "Satellite": 1.56,
+        "Chandkheda": 1.08
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "Dignitary Convoy Zone - SG Highway Corridor",
+          "severity": "critical"
+        }
+      ],
+      "advisories": [
+        "Deficit of 6 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 88,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    },
+    {
+      "id": "sim-1781417877450",
+      "timestamp": "2026-06-14T06:17:57.450Z",
+      "scenarioId": "RATHA_YATRA",
+      "name": "Jagannath Ratha Yatra Procession",
+      "description": "Annual procession with extreme pedestrian density, traffic roadblocks, and localized brawl risks in Maninagar, CG Road, and central Ahmedabad corridors.",
+      "hazardLevel": "CRITICAL",
+      "targetUnits": 18,
+      "availableUnits": 6,
+      "resourceDeficit": 12,
+      "sectorMultipliers": {
+        "Maninagar": 3,
+        "CG Road": 2.4,
+        "Vastrapur": 1.44,
+        "Thaltej": 0.96
+      },
+      "recommendedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "High Crowd Density zone - Jagannath Mandir Perimeter",
+          "severity": "high"
+        }
+      ],
+      "advisories": [
+        "Deficit of 12 PCR units detected for safe event security grid."
+      ],
+      "confidenceScore": 85,
+      "crowdMultiplier": 1.2,
+      "securityMultiplier": 1
+    }
+  ],
+  "appliedDecisions": [
+    {
+      "id": "apply-1781419398198",
+      "timestamp": "2026-06-14T06:43:18.198Z",
+      "scenarioId": "RATHA_YATRA",
+      "scenarioName": "Jagannath Ratha Yatra Procession",
+      "alertId": "ALT-1781419398188",
+      "appliedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "[SIMULATED] Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "active": true,
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "[SIMULATED] High Crowd Density zone - Jagannath Mandir Perimeter",
+          "active": true,
+          "severity": "high"
+        }
+      ],
+      "appliedDispatches": [
+        {
+          "vehicleId": "PCR-02",
+          "sector": "CG Road",
+          "lat": 23.0242,
+          "lng": 72.5614
+        },
+        {
+          "vehicleId": "PCR-04",
+          "sector": "Maninagar",
+          "lat": 22.9975,
+          "lng": 72.602
+        }
+      ]
+    },
+    {
+      "id": "apply-1781419071066",
+      "timestamp": "2026-06-14T06:37:51.066Z",
+      "scenarioId": "RATHA_YATRA",
+      "scenarioName": "Jagannath Ratha Yatra Procession",
+      "alertId": "ALT-1781419071049",
+      "appliedConstraints": [
+        {
+          "id": "sim-ry-001",
+          "type": "road_closure",
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "radius": 1200,
+          "description": "[SIMULATED] Procession Route Lockdown - Ashram Road & Ellis Bridge Corridor",
+          "active": true,
+          "severity": "critical"
+        },
+        {
+          "id": "sim-ry-002",
+          "type": "vip_area",
+          "lat": 22.9975,
+          "lng": 72.602,
+          "radius": 600,
+          "description": "[SIMULATED] High Crowd Density zone - Jagannath Mandir Perimeter",
+          "active": true,
+          "severity": "high"
+        }
+      ],
+      "appliedDispatches": [
+        {
+          "vehicleId": "PCR-02",
+          "sector": "CG Road",
+          "lat": 23.0242,
+          "lng": 72.5614
+        },
+        {
+          "vehicleId": "PCR-04",
+          "sector": "Maninagar",
+          "lat": 22.9975,
+          "lng": 72.602
+        }
+      ]
+    },
+    {
+      "id": "apply-1781418474590",
+      "timestamp": "2026-06-14T06:27:54.590Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "scenarioName": "SG Highway Dignitary Security Rally",
+      "alertId": "ALT-1781418474572",
+      "appliedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "[SIMULATED] Dignitary Convoy Zone - SG Highway Corridor",
+          "active": true,
+          "severity": "critical"
+        }
+      ],
+      "appliedDispatches": [
+        {
+          "vehicleId": "PCR-02",
+          "sector": "CG Road",
+          "lat": 23.0242,
+          "lng": 72.5614
+        },
+        {
+          "vehicleId": "PCR-04",
+          "sector": "Maninagar",
+          "lat": 22.9975,
+          "lng": 72.602
+        }
+      ]
+    },
+    {
+      "id": "apply-1781418087665",
+      "timestamp": "2026-06-14T06:21:27.665Z",
+      "scenarioId": "POLITICAL_RALLY",
+      "scenarioName": "SG Highway Dignitary Security Rally",
+      "alertId": "ALT-1781418087647",
+      "appliedConstraints": [
+        {
+          "id": "sim-pr-001",
+          "type": "vip_area",
+          "lat": 23.0596,
+          "lng": 72.5394,
+          "radius": 1000,
+          "description": "[SIMULATED] Dignitary Convoy Zone - SG Highway Corridor",
+          "active": true,
+          "severity": "critical"
+        }
+      ],
+      "appliedDispatches": [
+        {
+          "vehicleId": "PCR-02",
+          "sector": "CG Road",
+          "lat": 23.0242,
+          "lng": 72.5614
+        },
+        {
+          "vehicleId": "PCR-04",
+          "sector": "Maninagar",
+          "lat": 22.9975,
+          "lng": 72.602
+        }
+      ]
+    }
+  ]
+}

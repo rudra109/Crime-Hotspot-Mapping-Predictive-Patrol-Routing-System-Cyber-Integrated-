@@ -1,5 +1,57 @@
 [
   {
+    "id": "ALT-1781419398188",
+    "type": "Critical",
+    "message": "[DECISION CENTER] Tactical plan deployed for \"Jagannath Ratha Yatra Procession\". 2 safety road constraints activated. Please coordinate PCR unit coverage zones.",
+    "sector": "Maninagar",
+    "status": "Pending",
+    "incidentId": null,
+    "timestamp": "2026-06-14T06:43:18.188Z",
+    "escalationLevel": 1,
+    "routeCategory": "general_dispatch",
+    "source": "local",
+    "history": "[{\"event\":\"Alert Triggered\",\"timestamp\":\"2026-06-14T06:43:18.188Z\",\"details\":\"Alert created via LOCAL. Operational route assigned: GENERAL_DISPATCH.\"}]"
+  },
+  {
+    "id": "ALT-1781419071049",
+    "type": "Critical",
+    "message": "[DECISION CENTER] Tactical plan deployed for \"Jagannath Ratha Yatra Procession\". 2 safety road constraints activated. Please coordinate PCR unit coverage zones.",
+    "sector": "Maninagar",
+    "status": "Pending",
+    "incidentId": null,
+    "timestamp": "2026-06-14T06:37:51.049Z",
+    "escalationLevel": 1,
+    "routeCategory": "general_dispatch",
+    "source": "local",
+    "history": "[{\"event\":\"Alert Triggered\",\"timestamp\":\"2026-06-14T06:37:51.049Z\",\"details\":\"Alert created via LOCAL. Operational route assigned: GENERAL_DISPATCH.\"}]"
+  },
+  {
+    "id": "ALT-1781418474572",
+    "type": "Warning",
+    "message": "[DECISION CENTER] Tactical plan deployed for \"SG Highway Dignitary Security Rally\". 1 safety road constraints activated. Please coordinate PCR unit coverage zones.",
+    "sector": "SG Highway",
+    "status": "Pending",
+    "incidentId": null,
+    "timestamp": "2026-06-14T06:27:54.572Z",
+    "escalationLevel": 1,
+    "routeCategory": "general_dispatch",
+    "source": "local",
+    "history": "[{\"event\":\"Alert Triggered\",\"timestamp\":\"2026-06-14T06:27:54.572Z\",\"details\":\"Alert created via LOCAL. Operational route assigned: GENERAL_DISPATCH.\"}]"
+  },
+  {
+    "id": "ALT-1781418087647",
+    "type": "Warning",
+    "message": "[DECISION CENTER] Tactical plan deployed for \"SG Highway Dignitary Security Rally\". 1 safety road constraints activated. Please coordinate PCR unit coverage zones.",
+    "sector": "SG Highway",
+    "status": "Pending",
+    "incidentId": null,
+    "timestamp": "2026-06-14T06:21:27.647Z",
+    "escalationLevel": 1,
+    "routeCategory": "general_dispatch",
+    "source": "local",
+    "history": "[{\"event\":\"Alert Triggered\",\"timestamp\":\"2026-06-14T06:21:27.647Z\",\"details\":\"Alert created via LOCAL. Operational route assigned: GENERAL_DISPATCH.\"}]"
+  },
+  {
     "id": "ALT-1781337459245",
     "type": "Critical",
     "message": "[Smart City Panic SOS] Pole #SOS-POLE-14 activated in Maninagar. Lat/Lng: 22.9975, 72.602. Details: SOS Button pressed on public safety pole #14 near Maninagar market.",

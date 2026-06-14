@@ -3,7 +3,7 @@ import { DecisionService } from '../../services/decision-service';
 
 export const getProfiles = async (req: Request, res: Response) => {
   try {
-    const profiles = DecisionService.getScenarioProfiles();
+    const profiles = await DecisionService.getScenarioProfiles();
     return res.json({ profiles });
   } catch (e: any) {
     return res.status(500).json({ error: e.message });
@@ -60,6 +60,26 @@ export const applyDecisionStrategy = async (req: Request, res: Response) => {
       recommendedDispatches: recommendedDispatches || []
     });
     return res.json(result);
+  } catch (e: any) {
+    return res.status(500).json({ error: e.message });
+  }
+};
+
+export const getSimulationHistory = async (req: Request, res: Response) => {
+  try {
+    const limit = parseInt(String(req.query.limit || 20), 10);
+    const history = await DecisionService.getSimulationHistory(limit);
+    return res.json({ history });
+  } catch (e: any) {
+    return res.status(500).json({ error: e.message });
+  }
+};
+
+export const getAppliedDecisions = async (req: Request, res: Response) => {
+  try {
+    const limit = parseInt(String(req.query.limit || 20), 10);
+    const history = await DecisionService.getAppliedDecisions(limit);
+    return res.json({ history });
   } catch (e: any) {
     return res.status(500).json({ error: e.message });
   }

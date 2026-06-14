@@ -1,46 +1,46 @@
 {
   "vehicles": [
     {
-      "lat": 23.07765666266658,
-      "lng": 72.55922549278804,
-      "speed": 29,
-      "heading": 355,
-      "accuracy": 3.4795900425265804,
+      "lat": 23.083352004865535,
+      "lng": 72.56001300993533,
+      "speed": 39,
+      "heading": 22,
+      "accuracy": 3.5239383163871283,
       "status": "en_route",
       "batteryLevel": 88,
       "vehicleId": "PCR-01",
-      "timestamp": "2026-06-13T08:18:14.964Z"
+      "timestamp": "2026-06-14T06:48:03.327Z"
     },
     {
       "vehicleId": "PCR-02",
-      "lat": 22.973664909113026,
-      "lng": 72.72387365045893,
-      "speed": 33,
-      "heading": 353,
-      "timestamp": "2026-06-13T08:18:14.964Z",
-      "accuracy": 13.91209592303913,
+      "lat": 22.983148085105405,
+      "lng": 72.72501255485336,
+      "speed": 41,
+      "heading": 13,
+      "timestamp": "2026-06-14T06:48:03.327Z",
+      "accuracy": 12.846787467805788,
       "status": "en_route",
       "batteryLevel": 78
     },
     {
       "vehicleId": "PCR-03",
       "lat": 22.95,
-      "lng": 72.68318954234188,
-      "speed": 48,
-      "heading": 208,
-      "timestamp": "2026-06-13T08:18:14.964Z",
-      "accuracy": 18.30101898467008,
+      "lng": 72.67497240019885,
+      "speed": 56,
+      "heading": 207,
+      "timestamp": "2026-06-14T06:48:03.327Z",
+      "accuracy": 20,
       "status": "on_scene",
       "batteryLevel": 65
     },
     {
       "vehicleId": "PCR-04",
-      "lat": 23.112224764140063,
+      "lat": 23.122484166803076,
       "lng": 72.75,
-      "speed": 56,
-      "heading": 34,
-      "timestamp": "2026-06-13T08:18:14.964Z",
-      "accuracy": 18.368214861829905,
+      "speed": 50,
+      "heading": 28,
+      "timestamp": "2026-06-14T06:48:03.327Z",
+      "accuracy": 17.4969679099897,
       "status": "en_route",
       "batteryLevel": 88
     },
@@ -50,7 +50,7 @@
       "lng": 72.602,
       "speed": 0,
       "heading": 0,
-      "timestamp": "2026-06-13T08:18:14.964Z",
+      "timestamp": "2026-06-14T06:48:03.327Z",
       "accuracy": 6,
       "status": "idle",
       "batteryLevel": 55
@@ -60,8 +60,8 @@
       "lat": 23.062,
       "lng": 72.537,
       "speed": 42,
-      "heading": 19.16434410796188,
-      "timestamp": "2026-06-13T08:18:14.964Z",
+      "heading": 149.80143401920944,
+      "timestamp": "2026-06-14T06:48:03.327Z",
       "accuracy": 7,
       "status": "en_route",
       "batteryLevel": 97
@@ -160,6 +160,16 @@
       "description": "[SIMULATED] High Crowd Density zone - Jagannath Mandir Perimeter",
       "active": true,
       "severity": "high"
+    },
+    {
+      "id": "sim-pr-001",
+      "type": "vip_area",
+      "lat": 23.0596,
+      "lng": 72.5394,
+      "radius": 1000,
+      "description": "[SIMULATED] Dignitary Convoy Zone - SG Highway Corridor",
+      "active": true,
+      "severity": "critical"
     }
   ],
   "routes": [
@@ -494,96 +504,6 @@
       "priority": "normal"
     },
     {
-      "routeId": "route-PCR-02-1781330593500",
-      "vehicleId": "PCR-02",
-      "waypoints": [
-        {
-          "lat": 23.0225,
-          "lng": 72.5714,
-          "name": "HQ Base"
-        },
-        {
-          "lat": 23.0242,
-          "lng": 72.5614,
-          "name": "CG Road"
-        }
-      ],
-      "distanceKm": 4.5,
-      "estimatedMins": 12,
-      "assignedAt": "2026-06-13T06:03:13.500Z",
-      "status": "pending",
-      "currentWaypointIndex": 0,
-      "constraints": [
-        "rc-001",
-        "rc-003",
-        "rc-005",
-        "rc-test-001",
-        "sim-ry-test-01",
-        "sim-ry-001",
-        "sim-ry-002"
-      ],
-      "turnByTurnInstructions": [
-        {
-          "step": 1,
-          "instruction": "Start from HQ Base on Ashram Road",
-          "distance": 1041,
-          "duration": 94,
-          "fromLat": 23.0225,
-          "fromLng": 72.5714,
-          "toLat": 23.0242,
-          "toLng": 72.5614,
-          "streetName": "Ashram Road",
-          "maneuver": "depart"
-        }
-      ],
-      "priority": "urgent"
-    },
-    {
-      "routeId": "route-PCR-04-1781330593528",
-      "vehicleId": "PCR-04",
-      "waypoints": [
-        {
-          "lat": 23.0225,
-          "lng": 72.5714,
-          "name": "HQ Base"
-        },
-        {
-          "lat": 22.9975,
-          "lng": 72.602,
-          "name": "Maninagar"
-        }
-      ],
-      "distanceKm": 4.5,
-      "estimatedMins": 12,
-      "assignedAt": "2026-06-13T06:03:13.528Z",
-      "status": "pending",
-      "currentWaypointIndex": 0,
-      "constraints": [
-        "rc-001",
-        "rc-003",
-        "rc-005",
-        "rc-test-001",
-        "sim-ry-test-01",
-        "sim-ry-001",
-        "sim-ry-002"
-      ],
-      "turnByTurnInstructions": [
-        {
-          "step": 1,
-          "instruction": "Start from HQ Base on Ashram Road",
-          "distance": 4188,
-          "duration": 377,
-          "fromLat": 23.0225,
-          "fromLng": 72.5714,
-          "toLat": 22.9975,
-          "toLng": 72.602,
-          "streetName": "Ashram Road",
-          "maneuver": "depart"
-        }
-      ],
-      "priority": "urgent"
-    },
-    {
       "routeId": "route-PCR-01-1781334255088",
       "vehicleId": "PCR-01",
       "waypoints": [
@@ -627,6 +547,98 @@
         }
       ],
       "priority": "urgent"
+    },
+    {
+      "routeId": "route-PCR-02-1781419398194",
+      "vehicleId": "PCR-02",
+      "waypoints": [
+        {
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "name": "HQ Base"
+        },
+        {
+          "lat": 23.0242,
+          "lng": 72.5614,
+          "name": "CG Road"
+        }
+      ],
+      "distanceKm": 4.5,
+      "estimatedMins": 12,
+      "assignedAt": "2026-06-14T06:43:18.194Z",
+      "status": "pending",
+      "currentWaypointIndex": 0,
+      "constraints": [
+        "rc-001",
+        "rc-003",
+        "rc-005",
+        "rc-test-001",
+        "sim-ry-test-01",
+        "sim-ry-001",
+        "sim-ry-002",
+        "sim-pr-001"
+      ],
+      "turnByTurnInstructions": [
+        {
+          "step": 1,
+          "instruction": "Start from HQ Base on Ashram Road",
+          "distance": 1041,
+          "duration": 94,
+          "fromLat": 23.0225,
+          "fromLng": 72.5714,
+          "toLat": 23.0242,
+          "toLng": 72.5614,
+          "streetName": "Ashram Road",
+          "maneuver": "depart"
+        }
+      ],
+      "priority": "urgent"
+    },
+    {
+      "routeId": "route-PCR-04-1781419398197",
+      "vehicleId": "PCR-04",
+      "waypoints": [
+        {
+          "lat": 23.0225,
+          "lng": 72.5714,
+          "name": "HQ Base"
+        },
+        {
+          "lat": 22.9975,
+          "lng": 72.602,
+          "name": "Maninagar"
+        }
+      ],
+      "distanceKm": 4.5,
+      "estimatedMins": 12,
+      "assignedAt": "2026-06-14T06:43:18.197Z",
+      "status": "pending",
+      "currentWaypointIndex": 0,
+      "constraints": [
+        "rc-001",
+        "rc-003",
+        "rc-005",
+        "rc-test-001",
+        "sim-ry-test-01",
+        "sim-ry-001",
+        "sim-ry-002",
+        "sim-pr-001"
+      ],
+      "turnByTurnInstructions": [
+        {
+          "step": 1,
+          "instruction": "Start from HQ Base on Ashram Road",
+          "distance": 4188,
+          "duration": 377,
+          "fromLat": 23.0225,
+          "fromLng": 72.5714,
+          "toLat": 22.9975,
+          "toLng": 72.602,
+          "streetName": "Ashram Road",
+          "maneuver": "depart"
+        }
+      ],
+      "priority": "urgent"
     }
   ],
   "acknowledgments": [
@@ -650,18 +662,18 @@
       "officerNote": ""
     },
     {
+      "vehicleId": "PCR-01",
+      "routeId": "route-PCR-01-1781334255088",
+      "status": "pending"
+    },
+    {
       "vehicleId": "PCR-02",
-      "routeId": "route-PCR-02-1781330593500",
+      "routeId": "route-PCR-02-1781419398194",
       "status": "pending"
     },
     {
       "vehicleId": "PCR-04",
-      "routeId": "route-PCR-04-1781330593528",
-      "status": "pending"
-    },
-    {
-      "vehicleId": "PCR-01",
-      "routeId": "route-PCR-01-1781334255088",
+      "routeId": "route-PCR-04-1781419398197",
       "status": "pending"
     }
   ]

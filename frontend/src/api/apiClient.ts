@@ -383,6 +383,20 @@ export const applyTacticalRecommendation = async (payload: {
   return res.data;
 };
 
+export const fetchSimulationHistory = async (limit = 20): Promise<any[]> => {
+  try {
+    const res = await apiClient.get('/decision/simulations', { params: { limit } });
+    return res.data.history || [];
+  } catch { return []; }
+};
+
+export const fetchAppliedDecisions = async (limit = 20): Promise<any[]> => {
+  try {
+    const res = await apiClient.get('/decision/applications', { params: { limit } });
+    return res.data.history || [];
+  } catch { return []; }
+};
+
 // ─── Authentication & MFA ─────────────────────────────────────────────────────
 
 export const registerUser = async (payload: any): Promise<any> => {

@@ -4,7 +4,9 @@ import {
   runSimulation,
   calculateResourcePlan,
   getPatrolEfficiencyMetrics,
-  applyDecisionStrategy
+  applyDecisionStrategy,
+  getSimulationHistory,
+  getAppliedDecisions
 } from '../controllers/decisionController';
 
 const router = Router();
@@ -14,5 +16,7 @@ router.post('/simulate', runSimulation);
 router.post('/plan', calculateResourcePlan);
 router.get('/metrics', getPatrolEfficiencyMetrics);
 router.post('/apply', applyDecisionStrategy);
+router.get('/simulations', getSimulationHistory);
+router.get('/applications', getAppliedDecisions);
 
 export default router;
