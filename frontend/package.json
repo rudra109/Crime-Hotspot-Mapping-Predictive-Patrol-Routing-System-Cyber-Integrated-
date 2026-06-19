@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node server.js",
-    "build": "node -e \"console.log('Frontend runs directly from source; no build step required.')\"",
-    "start": "node server.js",
+    "dev": "node init && node server.js",
+    "build": "node init && node -e \"console.log('Frontend runs directly from source; no build step required.')\"",
+    "start": "node init && node server.js",
     "preview": "node server.js",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"

@@ -8,8 +8,6 @@
 **/*.pyc
 
 # Local env and logs
-**/.env
-**/.env.*
 !frontend/.env.example
 **/*.log
 
@@ -19,3 +17,4 @@
 # Nested repo metadata
 frontend/.git/
 
+config.bat

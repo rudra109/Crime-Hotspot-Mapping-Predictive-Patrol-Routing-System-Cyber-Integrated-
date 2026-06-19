@@ -4,9 +4,9 @@
   "description": "Enterprise-grade Node.js/Express backend for Crime Hotspot Mapping",
   "main": "dist/index.js",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "nodemon src/index.ts",
-    "build": "tsc",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && nodemon src/index.ts",
+    "build": "node init && tsc",
     "test": "jest"
   },
   "dependencies": {
